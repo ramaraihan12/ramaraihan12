@@ -1,7 +1,7 @@
 <a href="https://ramaraihan.is-a.dev"><img src="assets/banner.svg" alt="Rama Raihan, full-stack developer in Salatiga, Indonesia" width="100%" /></a>
 
 <p align="center">
-  Full-stack developer from Salatiga, Indonesia.<br/>
+  Full-stack developer from Indonesia.<br/>
   I build web apps end to end in Laravel and Next.js, with Postgres or MySQL underneath.<br/>
   I also build LLM apps: RAG, agents and the tools around them.
 </p>
