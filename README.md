@@ -1,7 +1,7 @@
 <a href="https://ramaraihan.is-a.dev"><img src="assets/banner.png" alt="My name in neon tubes on a gate in Salatiga at dusk. Rama Raihan, full-stack developer building AI apps." width="100%" /></a>
 
 <p align="center">
-  Full-stack developer and Forward Deployed Engineer from Indonesia.<br/>
+  Full-stack developer building AI apps from Indonesia.<br/>
   I build web apps end to end in Laravel and Next.js, with Postgres or MySQL underneath.<br/>
   I also build LLM apps: RAG, agents and the tools around them.
 </p>
