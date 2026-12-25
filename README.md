@@ -1,4 +1,4 @@
-<a href="https://ramaraihan.is-a.dev"><img src="assets/banner.svg" alt="Rama Raihan, full-stack developer in Salatiga, Indonesia" width="100%" /></a>
+<a href="https://ramaraihan.is-a.dev"><img src="assets/banner.png" alt="My name in neon tubes on a gate in Salatiga at dusk. Rama Raihan, full-stack developer building AI apps." width="100%" /></a>
 
 <p align="center">
   Full-stack developer and Forward Deployed Engineer from Indonesia.<br/>
@@ -129,7 +129,7 @@ AI apps
 - [text-to-sql-chat](https://github.com/ramaraihan12/text-to-sql-chat): ask a sales database questions in English or Indonesian, with the SQL checked before it runs. Python, LangChain, Streamlit, MCP. [Live page](https://text-to-sql-chat.streamlit.app).
 - [evalgate](https://github.com/ramaraihan12/evalgate): a GitHub check that fails a pull request when it makes an LLM app measurably worse. It runs a fixed question set on the base and the merge commit with a small Ollama model, compares them and comments on the PR. It guards text-to-sql-chat and docs-rag-assistant. Python, GitHub Actions, Ollama, Langfuse. [Results page](https://ramaraihan.is-a.dev/evalgate/).
 - [tiny-triage](https://github.com/ramaraihan12/tiny-triage): a 14 MB issue classifier that runs in the browser, fine-tuned on maintainer labels from 22 public repos and tested on six others it never saw. It beats a TF-IDF baseline on the issue type (0.71 against 0.63 macro-F1) but not on whether maintainers will ask for more info, and the page says so. Python, PyTorch, ONNX Runtime Web. [Live page](https://ramaraihan.is-a.dev/tiny-triage/).
-- [project-clipper](https://ramaraihan.is-a.dev/project-clipper/): my own pipeline that turns long videos into vertical 9:16 clips. It transcribes the video, picks the segments, crops them, burns in subtitles and uploads them to my YouTube channel. The code isn't public. Python, faster-whisper, Gemini, OpenCV, ffmpeg.
+- [project-clipper](https://github.com/ramaraihan12/project-clipper): the tools I use to turn my own long videos into vertical 9:16 clips. They transcribe a video file, pick the segments, crop them, burn in subtitles and upload the clips to my YouTube channel. Python, faster-whisper, Gemini, OpenCV, ffmpeg. [Project page](https://ramaraihan.is-a.dev/project-clipper/).
 
 ---
 
