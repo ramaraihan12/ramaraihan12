@@ -40,6 +40,7 @@
 | <img src="icons/reverb.svg" width="32" alt="Laravel Reverb" /> | **Laravel Reverb** | Websockets for antre. Ticket calls reach the staff console and the waiting room TV without polling. |
 | <img src="https://skillicons.dev/icons?i=php" width="36" alt="PHP" /> | **PHP** | The language behind all the Laravel work. |
 | <img src="https://skillicons.dev/icons?i=nodejs" width="36" alt="Node.js" /> | **Node.js** | Runs the server side of Next.js, route handlers and server actions. |
+| <img src="https://cdn.simpleicons.org/hono/E36002" width="32" alt="Hono" /> | **Hono** | Serves the endpoint of llm-gateway and streams the answers back over server-sent events. |
 | <img src="https://skillicons.dev/icons?i=python" width="36" alt="Python" /> | **Python** | Backend for my AI projects, managed with uv. |
 | <img src="https://skillicons.dev/icons?i=rust" width="36" alt="Rust" /> | **Rust** | webhook-inbox: receives webhooks, checks signatures and forwards them with retries. axum, tokio and sqlx. |
 | <img src="https://skillicons.dev/icons?i=go" width="36" alt="Go" /> | **Go** | pg-backup: streams a Postgres dump to S3-compatible storage and restores it to check it works. |
@@ -52,6 +53,7 @@
 | <img src="https://skillicons.dev/icons?i=postgres" width="36" alt="PostgreSQL" /> | **PostgreSQL** | My default. Relational data, migrations, a bit of PL/pgSQL when a query gets hairy. Row locks with SKIP LOCKED for queues in antre and webhook-inbox. |
 | <img src="https://skillicons.dev/icons?i=mysql" width="36" alt="MySQL" /> | **MySQL** | What most of my Laravel projects sit on, especially the ones on shared hosting. |
 | <img src="https://skillicons.dev/icons?i=mongodb" width="36" alt="MongoDB" /> | **MongoDB** | Used on an LMS, where the shape of the content kept changing on me. |
+| <img src="https://skillicons.dev/icons?i=supabase" width="36" alt="Supabase" /> | **Supabase** | Login, Postgres, receipt photos and live notifications in ralaex, with row level security on every table. |
 | <img src="https://cdn.simpleicons.org/drizzle/888888" width="32" alt="Drizzle ORM" /> | **Drizzle ORM** | Typed queries and migrations on Postgres in warung-pos. |
 
 
@@ -99,6 +101,17 @@
 | <img src="icons/openai.svg" width="24" alt="OpenAI" /> <img src="https://cdn.simpleicons.org/googlegemini/8E75B2" width="24" alt="Gemini" /> <img src="https://cdn.simpleicons.org/claude/D97757" width="24" alt="Claude" /> | **OpenAI, Gemini and Claude APIs** | One setting switches providers in each AI app, and my llm-gateway puts all of them behind one endpoint. |
 | <img src="https://cdn.simpleicons.org/postgresql/4169E1" width="32" alt="PostgreSQL (pgvector)" /> | **pgvector** | Vector search inside Postgres, so there is no separate vector database to run. |
 | <img src="https://cdn.simpleicons.org/modelcontextprotocol/888888" width="32" alt="MCP" /> | **MCP** | Exposes the guarded SQL tools of text-to-sql-chat to Claude Desktop and Cursor. |
+| <img src="icons/langfuse.svg" width="32" alt="Langfuse" /> | **Langfuse** | Traces a sample of the questions in docs-rag-assistant and text-to-sql-chat, with emails and phone numbers removed first, so I can see where answers fail. |
+| <img src="https://skillicons.dev/icons?i=pytorch" width="32" alt="PyTorch" /> <img src="https://cdn.simpleicons.org/onnx/888888" width="32" alt="ONNX" /> | **PyTorch and ONNX Runtime Web** | I fine-tuned the issue classifier in tiny-triage with PyTorch, then exported it to ONNX so it runs in the browser. |
+| <img src="https://skillicons.dev/icons?i=opencv" width="32" alt="OpenCV" /> <img src="https://cdn.simpleicons.org/ffmpeg/007808" width="32" alt="ffmpeg" /> | **faster-whisper, OpenCV and ffmpeg** | project-clipper: faster-whisper transcribes my videos, OpenCV finds the face to crop around, and ffmpeg renders the clips. |
+
+
+### 3D
+
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Name | Where I use it |
+|:----:|:-----|:------------------|
+| <img src="https://skillicons.dev/icons?i=godot" width="36" alt="Godot" /> | **Godot and GDScript** | A private 3D game I direct with AI coding agents. Happy to show it on request. |
+| <img src="https://skillicons.dev/icons?i=blender" width="36" alt="Blender" /> | **Blender** | Used on the same game. It also bakes the lighting of the 3D street on my portfolio site. |
 
 ---
 
